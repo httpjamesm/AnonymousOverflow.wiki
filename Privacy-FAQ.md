@@ -16,6 +16,6 @@ However, if you would like to prevent all third-party image connections, you can
 
 IP addresses and other browser metadata are never written to disk or stored by the app.
 
-IP addresses are stored ephemerally in memory to enforce an anti-scraping ratelimit, but it is deleted after your last request to the server. They are also discarded after the server is shutdown or restarted.
+IP addresses are stored ephemerally in memory without relation to browsing habits or other browser data to enforce an anti-scraping ratelimit, but they are deleted after your last request to the server. They are also discarded after the server is shutdown or restarted.
 
 While AnonymousOverflow itself doesn't store any information about visitors, the instance owner may log this data. You should ask your instance owner for more details regarding privacy practices or host your own if it is a serious concern.
