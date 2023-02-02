@@ -12,6 +12,8 @@ It depends. Unfortunately, proxying images is not very easy because StackOverflo
 
 However, if you would like to prevent all third-party image connections, you can use the image toggle to block all automatic loading.
 
+NOTE 2023/2/2: A solution has been found and will be implemented soon.
+
 ## Does AnonymousOverflow collect my IP address or other browser metadata?
 
 IP addresses and other browser metadata are never written to disk or stored by the app.
