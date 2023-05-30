@@ -13,6 +13,12 @@ AnonymousOverflow is deployed using Docker. Docker containerizes the app for a m
 
 If you don't have Docker already, follow the [official documentation](https://docs.docker.com/engine/install/) to install the engine.
 
+## Alternative: Use the pre-built Docker image
+
+Follow the documentation here: https://codeberg.org/aryak/-/packages/container/anonymousoverflow-docker-builds/latest.
+
+⚠️ This is an unofficial build and is not maintained by the maintainers of AnonymousOverflow.
+
 ## Clone the repo
 
 1. Find a directory to put AnonymousOverflow's source code. 
